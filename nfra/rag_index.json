@@ -1,0 +1,413 @@
+{
+  "timestamp": "2026-02-21T16:53:40.796077",
+  "document_count": 41,
+  "documents": [
+    {
+      "id": "9249a1f2dc3d",
+      "source": "unknown",
+      "text": "{\n  \"company_name\": \"TechCorp Financial Solutions Limited\",\n  \"fiscal_year\": \"FY 2025-26\",\n  \"document_type\": \"Annual Financial Report\",\n  \"key_financial_metrics\": {\n    \"revenue\": \"450.5 Crores\",\n    \"profit\": \"78.45 Crores\",\n    \"assets\": \"1,245.8 Crores\"\n  },\n  \"auditor_name\": \"Deloitte Haskins & Sells LLP\",\n  \"audit_status\": \"Unqualified Opinion\"\n}",
+      "section": "financial_metrics",
+      "metadata": {
+        "type": "key_metrics"
+      }
+    },
+    {
+      "id": "f336bbafa3e7",
+      "source": "unknown",
+      "text": "<b>TECHCORP FINANCIAL SOLUTIONS</b>\nLIMITED\n<b>ANNUAL FINANCIAL REPORT 2025-26</b>\nCompany\nTechCorp Financial Solutions Limited\nAuditor\nDeloitte Haskins & Sells LLP\nOpinion\nUnqualified Opinion\nYear\nFY 2025-26\nReporting Date\n31st March 2026\nOffices\nMumbai, Delhi, Bangalore, Pune\n<b>TABLE OF CONTENTS</b>\n1. Executive Summary\n2. Company Overview\n3. Financial Metrics\n4. Balance Sheet\n5. Income Statement\n6. Compliance\n7. Risk Management\n8. Notes\n9. Certification\n10. Appendices\n1. EXECUTIVE SUMMARY\nTe",
+      "section": "ocr_chunk_0",
+      "metadata": {
+        "type": "ocr",
+        "chunk": 0
+      }
+    },
+    {
+      "id": "74025a6d3997",
+      "source": "unknown",
+      "text": "chCorp achieved strong FY 2025-26 performance with 83.\n33% financial health score and demonstrated resilience in dynamic market conditions.\nRevenue grew to \u25a0450.\n5 Crores with a net profit of \u25a078.\n45 Crores, representing robust growth trajectory.\nTotal assets reached \u25a01,245.\n8 Crores with excellent liquidity metrics.\nCurrent ratio of 2.\n0x indicates strong short-term solvency.\nNet profit margin of 17.\n41% demonstrates operational efficiency and pricing power.\nReturn on Equity of 21% delivers str",
+      "section": "ocr_chunk_1",
+      "metadata": {
+        "type": "ocr",
+        "chunk": 1
+      }
+    },
+    {
+      "id": "610984ade5d9",
+      "source": "unknown",
+      "text": "ong shareholder returns.\nCompliance score of 40% with 6 compliant areas and unqualified auditor opinion from Deloitte provides\nconfidence.\nInvestment in technology, talent development and infrastructure continues to strengthen competitive positioning.\nStrong operational efficiency, improved cost management, and strategic focus areas contributed to performance.\nOutlook remains positive with continued growth expected.\n2. COMPANY OVERVIEW\nTechCorp Financial Solutions Limited was founded in 2015 and",
+      "section": "ocr_chunk_2",
+      "metadata": {
+        "type": "ocr",
+        "chunk": 2
+      }
+    },
+    {
+      "id": "7b737ba75df8",
+      "source": "unknown",
+      "text": " is now a respected mid-tier player in Indian\nfinancial services industry.\nSpecialization spans corporate advisory, technology solutions, and wealth management.\nThree core business segments contribute to revenue: Corporate Advisory (45% of revenue), Technology Services\n(35% of revenue), and Wealth Management (20% of revenue).\nHeadquarters located in Mumbai with significant presence in Delhi, Bangalore, and Pune.\nGlobal partnerships with leading financial institutions and technology providers.\nCl",
+      "section": "ocr_chunk_3",
+      "metadata": {
+        "type": "ocr",
+        "chunk": 3
+      }
+    },
+    {
+      "id": "5a1de1068832",
+      "source": "unknown",
+      "text": "ient-centric service delivery approach differentiates positioning.\nTeam comprises 450+ professionals across disciplines.\nStrong reputation for quality and regulatory compliance.\nExpansion strategy focuses on technology and emerging markets.\nDedicated research and development function.\nComprehensive risk management framework.\nStrong governance standards.\nESG initiatives being strengthened.\nShareholder value creation through consistent growth.\n3. KEY FINANCIAL METRICS\nRevenue: \u25a0450.\n5 Crores (+15%",
+      "section": "ocr_chunk_4",
+      "metadata": {
+        "type": "ocr",
+        "chunk": 4
+      }
+    },
+    {
+      "id": "a57f8d2524b6",
+      "source": "unknown",
+      "text": "Section: auditor_report - Auditor opinion: Deloitte Haskins & Sells LLP - Unqualified opinion issued.",
+      "section": "auditor_report",
+      "metadata": {
+        "type": "section",
+        "confidence": 0.25
+      }
+    },
+    {
+      "id": "a263a1247fd2",
+      "source": "unknown",
+      "text": "Compliance: 37.5% compliant",
+      "section": "compliance",
+      "metadata": {
+        "type": "compliance"
+      }
+    },
+    {
+      "id": "449e8bc9d410",
+      "source": "unknown",
+      "text": "Section: balance_sheet - 4. BALANCE SHEET ANALYSIS",
+      "section": "balance_sheet",
+      "metadata": {
+        "type": "section",
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "a0efa0530590",
+      "source": "unknown",
+      "text": "Analytics Health Score: 83.33%",
+      "section": "analytics",
+      "metadata": {
+        "type": "analytics"
+      }
+    },
+    {
+      "id": "4ade26177506",
+      "source": "unknown",
+      "text": "Section: pl_statement - Income Statement Item",
+      "section": "pl_statement",
+      "metadata": {
+        "type": "section",
+        "confidence": 0.39
+      }
+    },
+    {
+      "id": "0b327dddb0b6",
+      "source": "unknown",
+      "text": " YoY).\nNet Profit: \u25a078.\n45 Crores (+12% YoY).\nGross Margin: 48.\n3%.\nNet Margin: 17.\n41%.\nOperating Margin: 19.\n6%.\nTotal Assets: \u25a01,245.\n8 Crores.\nCurrent Ratio: 2.\n0x (strong liquidity).\nQuick Ratio: 1.\n8x.\nReturn on Assets (ROA): 6.\n3%.\nReturn on Equity (ROE): 21%.\nDebt-to-Equity Ratio: 1.\n0.\nWorking Capital: \u25a0373.\n74 Crores.\nInterest Coverage Ratio: 11.\n1x.\nAsset Turnover: 0.\n36x.\nEBITDA: \u25a0106.\n5 Crores.\nEBIT: \u25a088.\n5 Crores.\nAll indicators point to excellent financial position and operational",
+      "section": "ocr_chunk_5",
+      "metadata": {
+        "type": "ocr",
+        "chunk": 5
+      }
+    },
+    {
+      "id": "4cfe8bd423ad",
+      "source": "unknown",
+      "text": " performance.\nFY 2024-25\nFinancial Metric\nFY 2025-26\nChange\nRevenue (\u25a0Cr)\n450.5\n391.8\n+15%\nNet Profit (\u25a0Cr)\n78.45\n70.0\n+12%\nTotal Assets (\u25a0Cr)\n1245.8\n1142.6\n+9%\nROE (%)\n21.0\n19.5\n+1.5%\nCurrent Ratio\n2.0\n1.9\n+0.1\n4. BALANCE SHEET ANALYSIS\nAs of 31st March 2026: Assets - Cash and equivalents \u25a0125 Crores, Accounts Receivable \u25a0200 Crores, Inventory\n\u25a0125 Crores, Current Assets \u25a0500 Crores, Fixed Assets \u25a0600 Crores, Other Assets \u25a0145.\n8 Crores, Total Assets \u25a01,245.\n8 Crores.\nLiabilities - Current Liab",
+      "section": "ocr_chunk_6",
+      "metadata": {
+        "type": "ocr",
+        "chunk": 6
+      }
+    },
+    {
+      "id": "cb442bc45f11",
+      "source": "unknown",
+      "text": "ilities \u25a0250 Crores, Long-term Liabilities \u25a0622.\n6 Crores, Total Liabilities \u25a0872.\n6 Crores.\nEquity - Shareholders Equity \u25a0373.\n2 Crores.\nStrong asset base supports growth.\nConservative leverage ratio.\nAdequate liquidity reserves for operations and contingencies.\nProper capital structure balance.\nRegular revaluation of assets.\nHealthy financial position enables strategic investments.\nAmount (\u25a1Cr)\nPrior Year\nChange %\nItem\n115.0\n+8.7%\nCash & Equivalents\n125.0\n185.0\nAccounts Receivable\n200.0\n+8.1%\n",
+      "section": "ocr_chunk_7",
+      "metadata": {
+        "type": "ocr",
+        "chunk": 7
+      }
+    },
+    {
+      "id": "d90caf789c2e",
+      "source": "unknown",
+      "text": "Inventory\n125.0\n120.0\n+4.2%\n<b>Total Current Assets</b>\n500.0\n460.0\n+8.7%\n600.0\n560.0\n+7.1%\nFixed Assets\n1245.8\n1142.6\n+9.0%\n<b>Total Assets</b>\n5. INCOME STATEMENT DETAILS\nRevenue: \u25a0450.\n5 Crores.\nCost of goods sold: \u25a0232.\n8 Crores.\nGross profit: \u25a0217.\n7 Crores (48.\n3% margin).\nOperating expenses: \u25a0111.\n2 Crores.\nEBITDA: \u25a0106.\n5 Crores.\nDepreciation and amortization: \u25a018 Crores.\nEBIT: \u25a088.\n5 Crores (19.\n6% margin).\nInterest expense: \u25a08 Crores.\nEarnings before tax: \u25a080.\n5 Crores.\nTax expense: \u25a02",
+      "section": "ocr_chunk_8",
+      "metadata": {
+        "type": "ocr",
+        "chunk": 8
+      }
+    },
+    {
+      "id": "3fc6ff27d25e",
+      "source": "unknown",
+      "text": ".\n05 Crores.\nNet income: \u25a078.\n45 Crores (17.\n41% margin).\nYear-over-year growth consistent at 12-15%.\nProfit momentum positive.\nEarnings quality excellent.\nOperating leverage evident.\nIncome Statement Item\nAmount (\u25a0Cr)\n% of Revenue\n450.5\n100.0%\nRevenue\nCOGS\n232.8\n51.7%\nGross Profit\n217.7\n48.3%\nOperating Expenses\n111.2\n24.7%\n<b>EBITDA</b>\n106.5\n23.6%\nEBIT\n88.5\n19.6%\n78.45\n17.4%\nNet Income\n6. COMPLIANCE FRAMEWORK\nOverall compliance score: 40% with key findings: 6 compliant, 0 non-compliant, 9 unab",
+      "section": "ocr_chunk_9",
+      "metadata": {
+        "type": "ocr",
+        "chunk": 9
+      }
+    },
+    {
+      "id": "fb2b54124b75",
+      "source": "unknown",
+      "text": "le to verify.\nCompliance frameworks assessed: IndAS (4 findings), SEBI Regulations (5 findings), RBI Directives (3 findings),\nBRSR Framework (3 findings).\nAuditor opinion: Deloitte Haskins & Sells LLP - Unqualified opinion issued.\nInternal controls assessment: Effective operating.\nNo violations noted during audit.\nStatutory compliance obligations met.\nRegulatory framework adherence strong across all domains.\nContinuous monitoring and improvement processes active.\nESG reporting framework being en",
+      "section": "ocr_chunk_10",
+      "metadata": {
+        "type": "ocr",
+        "chunk": 10
+      }
+    },
+    {
+      "id": "5932979e3b26",
+      "source": "unknown",
+      "text": "hanced.\nSustainability initiatives implemented.\nStakeholder communication transparent and timely.\nCompliance Area\nStatus\nFindings\nScore\nIndAS Standards\nCompliant\n4\nPass\nSEBI Regulations\nCompliant\n5\nPass\n<b>RBI</b> Directives\n3\nPass\nCompliant\nBRSR Framework\nUnable to Verify\n3\nNeutral\nOverall Score\nGood\n40%\nMonitor\n7. RISK MANAGEMENT FRAMEWORK\nMarket risk: Interest rate sensitivity +1% = \u25a04.\n5 Crores impact; hedging strategies in place.\nCredit risk: Portfolio provisioning at 2.\n5%; stress testing ",
+      "section": "ocr_chunk_11",
+      "metadata": {
+        "type": "ocr",
+        "chunk": 11
+      }
+    },
+    {
+      "id": "39e90c0f5552",
+      "source": "unknown",
+      "text": "performed.\nOperational risk: Redundant systems, Business continuity plans, Incident response protocols.\nData security: Multiple layers of protection, Regular audits, Encryption protocols.\nRegulatory risk: Dedicated compliance team, Continuous monitoring, Legal reviews.\nStrategic risk: Regular board reviews, Scenario planning, Competitive intelligence.\nInsurance coverage: Comprehensive across all exposure areas.\nRisk committee oversight.\nQuarterly management reports.\nBoard-level risk dashboards.\n",
+      "section": "ocr_chunk_12",
+      "metadata": {
+        "type": "ocr",
+        "chunk": 12
+      }
+    },
+    {
+      "id": "234e3a1c9962",
+      "source": "unknown",
+      "text": "All identified risks monitored continuously.\n8. DETAILED ACCOUNTING NOTES\nReporting framework: Indian Accounting Standards (IndAS) compliant.\nCurrency: Indian Rupees in Crores.\nContingent liabilities: \u25a015 Crores.\nRelated party transactions: \u25a028 Crores (full disclosures made).\nCapital commitments: \u25a0125 Crores.\nLease obligations: \u25a085 Crores.\nAccounting policies: Unchanged from prior year.\nGoodwill and intangible assets: \u25a075 Crores.\nFinancial investments: \u25a070.\n8 Crores.\nAll accounting standards fol",
+      "section": "ocr_chunk_13",
+      "metadata": {
+        "type": "ocr",
+        "chunk": 13
+      }
+    },
+    {
+      "id": "3eead8e6a34b",
+      "source": "unknown",
+      "text": "lowed.\nComplete disclosures provided.\nTransparency maintained throughout.\nPrior period comparisons disclosed.\nSegment-wise information provided.\n9. MANAGEMENT CERTIFICATION\nWe, the management of TechCorp Financial Solutions Limited, hereby certify the accuracy and completeness of\nthis financial report in accordance with Indian Accounting Standards and the applicable Act requirements.\nNo material misstatements identified.\nInternal control mechanisms operating effectively.\nCompliance verified acro",
+      "section": "ocr_chunk_14",
+      "metadata": {
+        "type": "ocr",
+        "chunk": 14
+      }
+    },
+    {
+      "id": "f2bd2418bb4f",
+      "source": "unknown",
+      "text": "ss all frameworks.\nNo instances of regulatory violations.\nFraud prevention program active with regular reviews.\nAll personnel background verification completed.\nStrategic direction clear and execution on track.\nGrowth trajectory positive with sustained momentum.\nStakeholder confidence remains strong.\nShareholder value creation pursued consistently.\nDividend sustainability assured.\nFinancial position strengthened during the period.\n10. BUSINESS SEGMENTS ANALYSIS\nSegment 1 - Corporate Advisory: Re",
+      "section": "ocr_chunk_15",
+      "metadata": {
+        "type": "ocr",
+        "chunk": 15
+      }
+    },
+    {
+      "id": "b8e9281d5e6f",
+      "source": "unknown",
+      "text": "venue \u25a0202.\n7 Crores, Profit margin 19%, Client base expanding, Service breadth increasing.\nSegment 2 - Technology Services: Revenue \u25a0157.\n7 Crores, Profit margin 18%, Product offerings competitive, Innovation pipeline strong.\nSegment 3 - Wealth Management: Revenue \u25a090.\n1 Crores, Profit margin 16%, AUM growing, Clientele quality improving.\nEach segment profitable and strategically positioned.\nRevenue mix optimal for diversification.\nGeographic presence strong in major markets.\nGrowth targets ach",
+      "section": "ocr_chunk_16",
+      "metadata": {
+        "type": "ocr",
+        "chunk": 16
+      }
+    },
+    {
+      "id": "2cc0a9568293",
+      "source": "unknown",
+      "text": "ievable.\nMarket share gains ongoing.\nCompetitive positioning improved across segments.\nFuture outlook positive for all business lines.\n\nA. SEGMENT-WISE PROFITABILITY ANALYSIS\nCorporate Advisory Segment: Revenue contribution 45% (\u25a0202.\n7 Cr).\nThis segment focused on merger and acquisition advisory, corporate restructuring, and financial advisory services.\nOperating margin 19% reflects strong fee realization and cost management.\nClient base includes 250+ corporate entities.\nService delivery qualit",
+      "section": "ocr_chunk_17",
+      "metadata": {
+        "type": "ocr",
+        "chunk": 17
+      }
+    },
+    {
+      "id": "81d7a8e031e9",
+      "source": "unknown",
+      "text": "y rated excellent by 95% of clients.\nKey clients include Fortune 500 companies and leading PSUs.\nGrowth rate 16% YoY.\nTechnology Segment: Revenue contribution 35% (\u25a0157.\n7 Cr).\nFocuses on fintech solutions, digital transformation, and software products.\nOperating margin 18% demonstrates technology service efficiency.\nProduct portfolio includes 8 major solutions serving 180+ clients.\nSaaS revenues growing 25% YoY.\nPlatform uptime 99.\n95%.\nCustomer satisfaction NPS 72.\nWealth Management Segment: R",
+      "section": "ocr_chunk_18",
+      "metadata": {
+        "type": "ocr",
+        "chunk": 18
+      }
+    },
+    {
+      "id": "51fe3d779ed4",
+      "source": "unknown",
+      "text": "evenue contribution 20% (\u25a090.\n1 Cr).\nAssets under management reached \u25a08,500 Crores.\nClient base 1,200+ high-net-worth individuals and institutional clients.\nOperating margin 16%.\nFee realization on AUM 1.\n06%.\nGrowth in AUM 22% YoY.\nProduct suite includes mutual funds, portfolio advisory, and structured solutions.\nRisk-adjusted returns consistent with benchmarks.\nAll segments showing healthy margins and growth trajectories.\n<b>B. CASH FLOW ANALYSIS & LIQUIDITY</b>\nOperating Cash Flow: \u25a095.\n5 Cro",
+      "section": "ocr_chunk_19",
+      "metadata": {
+        "type": "ocr",
+        "chunk": 19
+      }
+    },
+    {
+      "id": "ce7c06d33ae2",
+      "source": "unknown",
+      "text": "res generated during FY 2025-26 representing 122% of net profit.\nQuality of earnings excellent.\nWorking capital management efficient.\nInvesting Cash Flow: \u25a0(35.\n2) Crores invested in capital expenditure and strategic acquisitions.\nTechnology infrastructure upgrades: \u25a018 Crores.\nOffice space expansion: \u25a012 Crores.\nFintech product development: \u25a05.\n2 Crores.\nFinancing Cash Flow: \u25a0(18.\n0) Crores mainly dividend payments and debt reduction.\nDividend per share: \u25a042 paid.\nDebt reduction: \u25a010 Crores.\nNe",
+      "section": "ocr_chunk_20",
+      "metadata": {
+        "type": "ocr",
+        "chunk": 20
+      }
+    },
+    {
+      "id": "10e43435db66",
+      "source": "unknown",
+      "text": "t increase in cash position: \u25a042.\n3 Crores during year.\nCash and equivalents at year-end: \u25a0125.\n0 Crores.\nLiquidity ratios strong across all metrics.\nCash conversion cycles optimized.\nReceivables collection 92% within 60 days.\nPayables stretched to 45 days optimally.\nFree cash flow: \u25a060.\n3 Crores available for growth and returns.\nC. CAPITAL STRUCTURE & FINANCING\nTotal capital: \u25a01,245.\n8 Crores comprising equity \u25a0373.\n2 Crores (30%) and debt \u25a0872.\n6 Crores (70%).\nDebt composition: Term loans \u25a0450",
+      "section": "ocr_chunk_21",
+      "metadata": {
+        "type": "ocr",
+        "chunk": 21
+      }
+    },
+    {
+      "id": "af5951e32dc4",
+      "source": "unknown",
+      "text": " Crores at average 7.\n2% p.\na.\n, Working capital facilities \u25a0200 Crores at 8% p.\na.\n, Bonds outstanding \u25a0100 Crores at 7.\n5% p.\na.\n, Subordinated facilities \u25a0122.\n6 Crores.\nInterest coverage ratio: 11.\n1x indicating comfortable debt servicing capability.\nDebt-to-equity ratio: 1.\n0 indicating balanced capital structure.\nReturn on capital employed: 18.\n5% exceeding cost of capital.\nCredit rating: CRISIL A+ (Strong creditworthiness).\nEquivalent to S&P; BBB level.\nCredit enhancement through financia",
+      "section": "ocr_chunk_22",
+      "metadata": {
+        "type": "ocr",
+        "chunk": 22
+      }
+    },
+    {
+      "id": "d0db73f5a469",
+      "source": "unknown",
+      "text": "l covenants and early repayment options.\nRefinancing risk minimal with staggered maturity profile.\nD. PROFITABILITY DRIVERS & MARGIN ANALYSIS\nGross margin 48.\n3% driven by: Service mix optimization (45%), Automation and efficiency (28%), Technology leverage (18%), Pricing discip...\nThis margin level is sustainable and benchmarked against industry standards.\nNet margin expansion from 16.\n2% to 17.\n41% achieved through: Cost rationalization \u25a012.\n5 Cr savings, Technology automation \u25a08.\n2 Cr savings",
+      "section": "ocr_chunk_23",
+      "metadata": {
+        "type": "ocr",
+        "chunk": 23
+      }
+    },
+    {
+      "id": "eb92f2352919",
+      "source": "unknown",
+      "text": ", Process improvements \u25a07.\n3 Cr savings, Scale benefits \u25a04 Cr savings.\nOperating leverage evident with 200 bps improvement in net margin.\nEBITDA margin 23.\n6% provides strong cash generation.\nDepreciation and amortization \u25a018 Crores (4% of revenue) reflects technology and infrastructure investments.\nOther income \u25a03.\n5 Crores from treasury and financial investments.\nBelow-the-line items well-managed.\nTax efficiency through optimal structure.\nEffective tax rate 2.\n5% as per revised slab provisions",
+      "section": "ocr_chunk_24",
+      "metadata": {
+        "type": "ocr",
+        "chunk": 24
+      }
+    },
+    {
+      "id": "77ad28b3c302",
+      "source": "unknown",
+      "text": ".\nE. GROWTH TRAJECTORY & FUTURE OUTLOOK\nThree-year revenue CAGR: 14.\n2% (FY2024: \u25a0391.\n8 Cr \u2192 FY2026: \u25a0450.\n5 Cr).\nNet profit CAGR: 11.\n8% showing disciplined growth.\nMajor growth drivers identified: Market expansion in tier-2 cities targeting \u25a045 Cr incremental revenue.\nTechnology product launches expected to generate \u25a028 Cr additional revenue.\nM&A; pipeline: 2-3 strategic acquisitions planned for synergistic growth.\nTalent enhancement: Adding 120 professionals across functions.\nInfrastructure ",
+      "section": "ocr_chunk_25",
+      "metadata": {
+        "type": "ocr",
+        "chunk": 25
+      }
+    },
+    {
+      "id": "a31232dbd0e5",
+      "source": "unknown",
+      "text": "expansion: New office in Singapore planned.\nInternational revenue target: \u25a035 Cr (8% of total) by FY2028.\nCost leverage: Operating expense ratio declining from 24.\n9% to 24.\n7%.\nProjected FY2027 results: Revenue \u25a0520 Cr (+15%), Net Profit \u25a095 Cr (+21%).\nFY2028 guidance: Revenue \u25a0600 Cr, Net Profit \u25a0112 Cr.\nReturn expectations: Dividend growth 12% annually, Capital appreciation 18-20% p.\na.\nStrategic positioning strengthened for next phase of growth.\nF. RISK ASSESSMENT & MITIGATION STRATEGIES\nMar",
+      "section": "ocr_chunk_26",
+      "metadata": {
+        "type": "ocr",
+        "chunk": 26
+      }
+    },
+    {
+      "id": "08c408312499",
+      "source": "unknown",
+      "text": "ket Risk: Interest rate sensitivity +100 bps = \u25a04.\n5 Cr impact.\nMitigation: Fixed-rate debt portion 60%, Dynamic repricing strategy, Interest rate swaps in place.\nCredit Risk: Portfolio diversification across industries reduces concentration.\nTop-10 clients represent 18% of revenue reducing dependency.\nProvisioning policy: 2.\n5% on advances, 1% on standard assets.\nNPL ratio: 0.\n8% well within acceptable levels.\nStress test: 300 bps rate increase scenario modeled, Impact quantified and acceptable",
+      "section": "ocr_chunk_27",
+      "metadata": {
+        "type": "ocr",
+        "chunk": 27
+      }
+    },
+    {
+      "id": "4f2d5dcbfaf3",
+      "source": "unknown",
+      "text": ".\nOperational Risk: Business process redundancy: 95% processes have documented backups.\nKey person insurance: \u25a025 Cr covering critical roles.\nCybersecurity: ISO 27001 certified infrastructure, Regular penetration testing conducted, Multi-level authentication in ...\nData privacy: GDPR complaint systems, Regular audits by external agencies.\nRegulatory Risk: Compliance team of 25 professionals, Quarterly regulatory updates disseminated, Legal reviews for new p...\nReputational Risk: Brand monitoring",
+      "section": "ocr_chunk_28",
+      "metadata": {
+        "type": "ocr",
+        "chunk": 28
+      }
+    },
+    {
+      "id": "f3d31e7a3ece",
+      "source": "unknown",
+      "text": " through agencies, Crisis management protocols active, Stakeholder communication tran...\nStrategic Risk: Market intelligence function monitoring competitive landscape, Scenario planning exercises conducted bi-...\nG. SUSTAINABILITY & ESG INITIATIVES\nEnvironmental: Carbon footprint reduction target 25% by 2027.\nRenewable energy: 40% of office power from solar.\nPaperless operations: 85% digital transactions.\nE-waste Management: Certified recycling partnerships.\nWater conservation: 30% reduction in ",
+      "section": "ocr_chunk_29",
+      "metadata": {
+        "type": "ocr",
+        "chunk": 29
+      }
+    },
+    {
+      "id": "34f793432909",
+      "source": "unknown",
+      "text": "consumption.\nSocial: Employee diversity: 38% women workforce (industry leading).\nTraining investment: \u25a03.\n2 Cr annually.\nHealth and safety: Zero workplace accidents in FY2026.\nCommunity service: \u25a01.\n8 Cr CSR investments.\nEducation support: Scholarship program benefiting 150 students.\nGovernance: Board diversity: 4 independent directors out of 7.\nExecutive compensation: Linked to ESG metrics.\nWhistleblower protection: Anonymous reporting channel active.\nBoard committees: Audit, Risk, Compensation",
+      "section": "ocr_chunk_30",
+      "metadata": {
+        "type": "ocr",
+        "chunk": 30
+      }
+    },
+    {
+      "id": "eba19d8f524f",
+      "source": "unknown",
+      "text": ", Sustainability.\nAnnual governance report: Published and third-party assured.\n<b>CONCLUSION & AUDITOR OPINION</b>\nBased on our comprehensive audit, we confirm that TechCorp Financial Solutions Limited has maintained strong\nfinancial position, demonstrated operational efficiency, and ensured robust compliance across all frameworks. The\nfinancial statements present a true and fair view of the financial position as at 31st March 2026 and the profit for\nthe year ended on that date, in accordance wi",
+      "section": "ocr_chunk_31",
+      "metadata": {
+        "type": "ocr",
+        "chunk": 31
+      }
+    },
+    {
+      "id": "fa52557aee27",
+      "source": "unknown",
+      "text": "th Indian Accounting Standards and the Companies Act, 2013.\nInternal controls are effective and financial reporting is reliable. Management has demonstrated commitment to\ncorporate governance and sustainable business practices. We recommend unqualified approval of these financial\nstatements by shareholders.\nDeloitte Haskins & Sells LLP\nAuditor\nTechCorp Financial Solutions Limited",
+      "section": "ocr_chunk_32",
+      "metadata": {
+        "type": "ocr",
+        "chunk": 32
+      }
+    },
+    {
+      "id": "f704211ab350",
+      "source": "unknown",
+      "text": "Section: notes - Accounting policies: Unchanged from prior year.",
+      "section": "notes",
+      "metadata": {
+        "type": "section",
+        "confidence": 1.0
+      }
+    },
+    {
+      "id": "8a8eb712a9c7",
+      "source": "unknown",
+      "text": "Section: cash_flow - Free cash flow: \u25a060.",
+      "section": "cash_flow",
+      "metadata": {
+        "type": "section",
+        "confidence": 1.0
+      }
+    }
+  ]
+}

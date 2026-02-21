@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+venv_*/
+ENV/
+.venv
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+.next/
+out/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Data
+data/input/samples/*
+data/output/results/*
+data/output/jobs/*
+uploads/*
+!data/input/samples/.gitkeep
+!data/output/results/.gitkeep
+!data/output/jobs/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Test
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Misc
+*.zip
+*.tar.gz
+*.pdf
+*.xlsx
+*.xls
+*.csv
+!sample_financial_report.pdf

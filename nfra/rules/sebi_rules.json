@@ -1,0 +1,69 @@
+{
+  "framework": "SEBI",
+  "rules": [
+    {
+      "rule_id": "SEBI_001",
+      "framework": "SEBI",
+      "category": "Company Information",
+      "rule_text": "Company name and registration details must be clearly stated",
+      "severity": "critical",
+      "description": "Basic disclosure of company identity"
+    },
+    {
+      "rule_id": "SEBI_002",
+      "framework": "SEBI",
+      "category": "Reporting Period",
+      "rule_text": "Reporting period (financial year) must be disclosed",
+      "severity": "critical",
+      "description": "Clear statement of FY period for which report is presented"
+    },
+    {
+      "rule_id": "SEBI_003",
+      "framework": "SEBI",
+      "category": "Auditor Information",
+      "rule_text": "Statutory auditor name and firm must be disclosed",
+      "severity": "critical",
+      "description": "Name and firm of auditor conducting statutory audit"
+    },
+    {
+      "rule_id": "SEBI_004",
+      "framework": "SEBI",
+      "category": "Corporate Governance",
+      "rule_text": "Corporate governance report must be included (SEBI Code)",
+      "severity": "high",
+      "description": "SEBI Listing Obligations and Disclosure Requirements (LODR) compliance"
+    },
+    {
+      "rule_id": "SEBI_005",
+      "framework": "SEBI",
+      "category": "Board Composition",
+      "rule_text": "Board composition and independence must be disclosed",
+      "severity": "high",
+      "description": "Details of board members, their roles, and independence status"
+    },
+    {
+      "rule_id": "SEBI_006",
+      "framework": "SEBI",
+      "category": "Risk Management",
+      "rule_text": "Risk management framework and practices must be disclosed",
+      "severity": "high",
+      "description": "SEBI requires disclosure of risk management policies"
+    },
+    {
+      "rule_id": "SEBI_007",
+      "framework": "SEBI",
+      "category": "Disclosure",
+      "rule_text": "Material contracts and agreements must be disclosed",
+      "severity": "medium",
+      "description": "Disclosure of significant contracts and relationships"
+    },
+    {
+      "rule_id": "SEBI_008",
+      "framework": "SEBI",
+      "category": "Dividend",
+      "rule_text": "Dividend policy and distribution must be disclosed",
+      "severity": "medium",
+      "description": "Clear disclosure of dividend policy and distributions"
+    }
+  ]
+}

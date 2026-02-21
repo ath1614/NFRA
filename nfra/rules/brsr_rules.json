@@ -1,0 +1,61 @@
+{
+  "framework": "BRSR",
+  "rules": [
+    {
+      "rule_id": "BRSR_001",
+      "framework": "BRSR",
+      "category": "Environmental Management",
+      "rule_text": "Environmental management and sustainability practices must be disclosed",
+      "severity": "high",
+      "description": "BRSR E1-E8: Environmental disclosures (energy, water, emissions, waste)"
+    },
+    {
+      "rule_id": "BRSR_002",
+      "framework": "BRSR",
+      "category": "Social Responsibility",
+      "rule_text": "Social responsibility initiatives and employee welfare must be disclosed",
+      "severity": "high",
+      "description": "BRSR S1-S8: Social disclosures (diversity, safety, training, community)"
+    },
+    {
+      "rule_id": "BRSR_003",
+      "framework": "BRSR",
+      "category": "Governance",
+      "rule_text": "Board composition, governance practices and accountability must be disclosed",
+      "severity": "high",
+      "description": "BRSR G1-G4: Governance disclosures (board diversity, ethics, compliance)"
+    },
+    {
+      "rule_id": "BRSR_004",
+      "framework": "BRSR",
+      "category": "Stakeholder Engagement",
+      "rule_text": "Stakeholder engagement and materiality assessment must be disclosed",
+      "severity": "high",
+      "description": "Engagement with stakeholders and materiality matrix"
+    },
+    {
+      "rule_id": "BRSR_005",
+      "framework": "BRSR",
+      "category": "GHG Emissions",
+      "rule_text": "GHG emissions (Scope 1, 2, 3) must be tracked and disclosed",
+      "severity": "high",
+      "description": "Comprehensive greenhouse gas emissions reporting"
+    },
+    {
+      "rule_id": "BRSR_006",
+      "framework": "BRSR",
+      "category": "Supply Chain",
+      "rule_text": "Supply chain sustainability practices must be disclosed",
+      "severity": "medium",
+      "description": "ESG practices within supply chain and vendor management"
+    },
+    {
+      "rule_id": "BRSR_007",
+      "framework": "BRSR",
+      "category": "Product Responsibility",
+      "rule_text": "Product safety and quality standards must be disclosed",
+      "severity": "medium",
+      "description": "Product lifecycle and customer responsibility practices"
+    }
+  ]
+}

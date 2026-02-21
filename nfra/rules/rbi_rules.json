@@ -1,0 +1,61 @@
+{
+  "framework": "RBI",
+  "rules": [
+    {
+      "rule_id": "RBI_001",
+      "framework": "RBI",
+      "category": "Capital Adequacy",
+      "rule_text": "Capital adequacy ratio must be disclosed as per RBI guidelines",
+      "severity": "critical",
+      "description": "Applicable to banks and financial institutions regulated by RBI"
+    },
+    {
+      "rule_id": "RBI_002",
+      "framework": "RBI",
+      "category": "Asset Quality",
+      "rule_text": "Non-Performing Assets (NPA) and asset classification must be disclosed",
+      "severity": "critical",
+      "description": "Detailed NPA schedule and provisioning as per RBI guidelines"
+    },
+    {
+      "rule_id": "RBI_003",
+      "framework": "RBI",
+      "category": "Liquidity",
+      "rule_text": "Liquidity coverage ratio and liquidity management must meet RBI guidelines",
+      "severity": "critical",
+      "description": "Statutory liquidity ratio (SLR) and cash reserve ratio (CRR) compliance"
+    },
+    {
+      "rule_id": "RBI_004",
+      "framework": "RBI",
+      "category": "Compliance",
+      "rule_text": "KYC and AML/CFT compliance must be disclosed",
+      "severity": "critical",
+      "description": "RBI compliance for Know Your Customer and Anti-Money Laundering"
+    },
+    {
+      "rule_id": "RBI_005",
+      "framework": "RBI",
+      "category": "Data Security",
+      "rule_text": "Cybersecurity and data protection measures must be disclosed",
+      "severity": "high",
+      "description": "RBI guidelines on IT infrastructure and data security"
+    },
+    {
+      "rule_id": "RBI_006",
+      "framework": "RBI",
+      "category": "Lending Policy",
+      "rule_text": "Lending policy and credit risk management must be disclosed",
+      "severity": "high",
+      "description": "Detailed lending policies and risk management framework"
+    },
+    {
+      "rule_id": "RBI_007",
+      "framework": "RBI",
+      "category": "Derivatives",
+      "rule_text": "Derivative positions and hedging strategies must be disclosed",
+      "severity": "medium",
+      "description": "Applicable to banks engaged in derivative trading"
+    }
+  ]
+}

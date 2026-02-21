@@ -1,0 +1,165 @@
+{
+  "framework": "IndAS",
+  "rules": [
+    {
+      "rule_id": "INDAS_001",
+      "framework": "IndAS",
+      "category": "Balance Sheet",
+      "rule_text": "Balance Sheet should be presented with comparative figures (current and prior year)",
+      "severity": "critical",
+      "description": "IndAS 1 requires presentation of balance sheet with prior year comparison"
+    },
+    {
+      "rule_id": "INDAS_002",
+      "framework": "IndAS",
+      "category": "Profit & Loss",
+      "rule_text": "Statement of Profit and Loss must include all required line items",
+      "severity": "critical",
+      "description": "Complete P&L statement including revenue, expenses, and profit"
+    },
+    {
+      "rule_id": "INDAS_003",
+      "framework": "IndAS",
+      "category": "Accounting Policies",
+      "rule_text": "Accounting policies must be disclosed as first note to financial statements",
+      "severity": "critical",
+      "description": "IndAS 1 requires comprehensive disclosure of accounting policies"
+    },
+    {
+      "rule_id": "INDAS_004",
+      "framework": "IndAS",
+      "category": "Audit Report",
+      "rule_text": "Auditor's report on financial statements must be included",
+      "severity": "critical",
+      "description": "Required under company law and auditing standards"
+    },
+    {
+      "rule_id": "INDAS_005",
+      "framework": "IndAS",
+      "category": "Cash Flow Statement",
+      "rule_text": "Cash flow statement must be presented (operating, investing, financing activities)",
+      "severity": "high",
+      "description": "Required presentation of cash flows using indirect method"
+    },
+    {
+      "rule_id": "INDAS_006",
+      "framework": "IndAS",
+      "category": "Going Concern",
+      "rule_text": "Management must assess and disclose going concern assumptions",
+      "severity": "high",
+      "description": "IndAS 1 requires explicit going concern assessment"
+    },
+    {
+      "rule_id": "INDAS_007",
+      "framework": "IndAS",
+      "category": "Related Party",
+      "rule_text": "Related party transactions must be disclosed",
+      "severity": "high",
+      "description": "IndAS 24 requires comprehensive related party disclosures"
+    },
+    {
+      "rule_id": "INDAS_008",
+      "framework": "IndAS",
+      "category": "Segment Information",
+      "rule_text": "Segment information must be disclosed (if applicable)",
+      "severity": "medium",
+      "description": "IndAS 8 - Operating segments reporting"
+    },
+    {
+      "rule_id": "INDAS_009",
+      "framework": "IndAS",
+      "category": "Schedule III - Assets",
+      "rule_text": "Non-current assets must be classified as: Property Plant & Equipment, Capital WIP, Intangible Assets, Financial Assets, Deferred Tax Assets",
+      "severity": "critical",
+      "description": "Schedule III Division II requires specific classification of non-current assets"
+    },
+    {
+      "rule_id": "INDAS_010",
+      "framework": "IndAS",
+      "category": "Schedule III - Assets",
+      "rule_text": "Current assets must be classified as: Inventories, Trade Receivables, Cash & Cash Equivalents, Other Financial Assets, Other Current Assets",
+      "severity": "critical",
+      "description": "Schedule III Division II requires specific classification of current assets"
+    },
+    {
+      "rule_id": "INDAS_011",
+      "framework": "IndAS",
+      "category": "Schedule III - Equity",
+      "rule_text": "Equity must show: Share Capital, Other Equity (Reserves & Surplus, Retained Earnings)",
+      "severity": "critical",
+      "description": "Schedule III requires detailed equity breakdown"
+    },
+    {
+      "rule_id": "INDAS_012",
+      "framework": "IndAS",
+      "category": "Schedule III - Liabilities",
+      "rule_text": "Non-current liabilities must include: Borrowings, Provisions, Deferred Tax Liabilities",
+      "severity": "critical",
+      "description": "Schedule III requires classification of non-current liabilities"
+    },
+    {
+      "rule_id": "INDAS_013",
+      "framework": "IndAS",
+      "category": "Schedule III - Liabilities",
+      "rule_text": "Current liabilities must include: Borrowings, Trade Payables, Other Financial Liabilities, Provisions",
+      "severity": "critical",
+      "description": "Schedule III requires classification of current liabilities"
+    },
+    {
+      "rule_id": "INDAS_014",
+      "framework": "IndAS",
+      "category": "Schedule III - P&L",
+      "rule_text": "Revenue from operations must be disclosed separately from other income",
+      "severity": "critical",
+      "description": "Schedule III requires separate disclosure of operating revenue"
+    },
+    {
+      "rule_id": "INDAS_015",
+      "framework": "IndAS",
+      "category": "Schedule III - P&L",
+      "rule_text": "Expenses must be classified by nature: Employee benefits, Depreciation, Finance costs, Other expenses",
+      "severity": "high",
+      "description": "Schedule III requires expense classification by nature"
+    },
+    {
+      "rule_id": "INDAS_016",
+      "framework": "IndAS",
+      "category": "Schedule III - EPS",
+      "rule_text": "Earnings per share (Basic and Diluted) must be disclosed on face of P&L",
+      "severity": "high",
+      "description": "IndAS 33 requires EPS disclosure for listed companies"
+    },
+    {
+      "rule_id": "INDAS_017",
+      "framework": "IndAS",
+      "category": "Fair Value",
+      "rule_text": "Fair value measurement hierarchy must be disclosed for financial instruments",
+      "severity": "high",
+      "description": "IndAS 113 requires Level 1, 2, 3 fair value hierarchy disclosure"
+    },
+    {
+      "rule_id": "INDAS_018",
+      "framework": "IndAS",
+      "category": "Contingent Liabilities",
+      "rule_text": "Contingent liabilities and commitments must be disclosed in notes",
+      "severity": "high",
+      "description": "IndAS 37 requires disclosure of contingent liabilities"
+    },
+    {
+      "rule_id": "INDAS_019",
+      "framework": "IndAS",
+      "category": "Subsequent Events",
+      "rule_text": "Material events after reporting date must be disclosed",
+      "severity": "high",
+      "description": "IndAS 10 requires disclosure of events after balance sheet date"
+    },
+    {
+      "rule_id": "INDAS_020",
+      "framework": "IndAS",
+      "category": "Materiality",
+      "rule_text": "All material items must be presented separately in financial statements",
+      "severity": "medium",
+      "description": "IndAS 1 requires separate presentation of material items"
+    }
+  ]
+}
