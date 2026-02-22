@@ -227,7 +227,7 @@ This project is licensed under the MIT License - see [LICENSE](LICENSE) file.
 ## 📞 Contact
 
 - **Website:** www.yellowsense.in
-- **Email:** contact@yellowsense.in
+- **Email:** atharv@ai.yellowsense.in
 - **GitHub:** https://github.com/ath1614/NFRA
 
 ---
